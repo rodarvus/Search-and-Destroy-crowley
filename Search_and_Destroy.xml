@@ -51,7 +51,7 @@ PLUGIN_NAME = GetPluginInfo(GetPluginID(), 1)
 SCHEMA_VERSION = 7
 
 prevBeta = "5.9m"
-betaVersion = "5.9n"
+betaVersion = "5.9n-snd-test1"
 
 local current_sd_version = "Search & Destroy v" .. PLUGIN_VERSION .. " (Beta " .. betaVersion .. ")"
 
